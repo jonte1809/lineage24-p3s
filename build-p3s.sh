@@ -14,13 +14,13 @@ LOGFILE="$(pwd)/livelog"
 # Mirror all output to livelog (appending) while still showing it.
 exec > >(tee -a "$LOGFILE") 2>&1
 
-export CCACHE_DIR=/mnt/sdb1/ccache
+export CCACHE_DIR="${CCACHE_DIR:-/mnt/sdb1/ccache}"
 export USE_CCACHE=1
 export CCACHE_EXEC=/usr/bin/ccache
-export CCACHE_COMPRESS=1
+export CCACHE_COMPRESS="${CCACHE_COMPRESS:-1}"
 export LC_ALL=C
 # 64 hardware threads; leave RAM headroom for the JVM + soong.
-export _JAVA_OPTIONS="-Xmx64g"
+export _JAVA_OPTIONS="${_JAVA_OPTIONS:--Xmx64g}"
 
 source build/envsetup.sh >/dev/null
 

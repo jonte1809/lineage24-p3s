@@ -20,9 +20,22 @@ Base trees are exy2100 LineageOS 23.2 + Samsung SLSI + LineageOS 24.0 platform p
 - **Removed duplicate vendor modules:** `libivp.elf`, `liblog.elf`, `libnn.elf`, etc. **`librecordalive` resolved correctly:** keep real p3s prebuilt; remove common empty stub.
 - **Fingerprint / IDs:** real stock fingerprint `samsung/p3sxxx/essi:15/AP3A.240905.015.A2/G998BXXSJHZC2:user/release-keys`; `SM-G998B`; stock PDA `G998BXXSJHZC2`.
 
+## Latest checkpoint — **not phone tested**
+
+**Repo:** <https://github.com/jonte1809/lineage24-p3s>
+
+- **`m -j64 bacon` completed successfully** for patched Linux 5.4 `p3s`; VINTF **`COMPATIBLE`**; `Package Complete`; `Build Succeeded`.
+- **CFI initcall patch:** `patches/kernel-cfi-initcall.patch`. Narrow `__nocfi` call only for exact built-in init or exact `MODULE_STATE_COMING` module `mod->init`; original `s3c2410_wdt` strict-CFI panic addressed **in build**, runtime not verified. Applies inside `kernel/samsung/universal2100`.
+- **Vibration patch:** `patches/p3s-cs40l25a-firmware.patch`. Adds verified stock p3s CS40L25A `cs40l20.bin`, `cs40l25a.wmfw`, `cs40l25a_exc.bin`, `cs40l25a_f0.bin` + matching vendor copy rules; no runtime haptic test. Requires matching stock `G998BXXSJHZC2` + don't add duplicates.
+- **RAM cache:** `patches/build-ram-ccache.patch`. Optional `CCACHE_DIR`, `CCACHE_COMPRESS`, `_JAVA_OPTIONS`; `/dev/shm/ccache`, `CCACHE_COMPRESS=0`, `_JAVA_OPTIONS=-Xmx256g`, `CCACHE_DIR=... ccache -M 256G`, `m -j64`. No speedup benchmark.
+- **Not applied / verified:** **Floppy rebase to `FlopKernel-Series/flop_exynos2100_kernel`**, **Sound**, **Vibration runtime**, **Screenlocks**, **Camera**, screenshot/download, SELinux enforcing + matching full-partition test. Kernel remains matching universal2100 Linux 5.4; don't rebase to FloppyKernel 5.10.
+- **Sound finding:** verbatim stock `mixer_paths`, `mixer_gains`, `mixer`, CS35L40 + matching audio firmware present; no output-routing change; keypad/dialer tones only through earpiece + no other sound requires `AudioFlinger`, `AudioPolicy`, HAL, routing + SELinux + hardware diagnostics.
+- **Screenlock finding:** PINs don't work + “Screen lock has already been changed”; no reset/wipe; need correct current PIN + error stage + `LockSettings`, Keyguard, CE/FBE, SELinux + matching `rom.patch` diagnostics.
+- **Reproducibility:** `docs/REPRODUCE.md`; full matching stock + proprietary + generated vendor + outputs remain off GitHub.
+
 ## Current blocker / progress
 
-- **`m -j64 bacon` completed successfully.**
+- **`m -j64 bacon` completed successfully**; runtime blocker originally `s3c2410_wdt` strict CFI `__cfi_check_fail` + `__cfi_check`, `do_one_initcall`, `do_init_module`, `load_module`, before Android `init`; CFI patch built, phone verification pending.
 - `checkpolicy` passed; `file_contexts`, `genfs_contexts`, property/domain collision fixes in.
 - `file_contexts` duplicates removed: `/dev/goodix_fp`, `samsung.hardware.media.c2-service`.
 - `genfs_contexts` duplicates removed: `gpu_freq_table`, `npu_exynos/version`.
