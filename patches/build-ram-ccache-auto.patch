@@ -1,0 +1,22 @@
+--- a/build-p3s.sh
++++ b/build-p3s.sh
+@@ -14,10 +14,17 @@
+ # Mirror all output to livelog (appending) while still showing it.
+ exec > >(tee -a "$LOGFILE") 2>&1
+ 
+-export CCACHE_DIR="${CCACHE_DIR:-/mnt/sdb1/ccache}"
++# Prefer the RAM-backed ccache when it already exists: tmpfs hits are fast and
++# the cache is small enough to skip compression. Fall back to the disk cache.
++if [ -z "${CCACHE_DIR:-}" ] && [ -d /dev/shm/ccache ]; then
++  export CCACHE_DIR=/dev/shm/ccache
++  export CCACHE_COMPRESS="${CCACHE_COMPRESS:-0}"
++else
++  export CCACHE_DIR="${CCACHE_DIR:-/mnt/sdb1/ccache}"
++  export CCACHE_COMPRESS="${CCACHE_COMPRESS:-1}"
++fi
+ export USE_CCACHE=1
+ export CCACHE_EXEC=/usr/bin/ccache
+-export CCACHE_COMPRESS="${CCACHE_COMPRESS:-1}"
+ export LC_ALL=C
+ # 64 hardware threads; leave RAM headroom for the JVM + soong.
+ export _JAVA_OPTIONS="${_JAVA_OPTIONS:--Xmx64g}"
