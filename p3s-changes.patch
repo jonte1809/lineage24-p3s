@@ -3784,6 +3784,23 @@ index 05ef5b3..557d56b 100644
  
 -# NPU version
 -type sysfs_npu_version, sysfs_type, r_fs_type, fs_type;
+diff --git a/sepolicy/vendor/file_contexts b/sepolicy/vendor/file_contexts
+index e7c1444..b30c649 100644
+--- a/sepolicy/vendor/file_contexts
++++ b/sepolicy/vendor/file_contexts
+@@ -15,7 +15,6 @@
+ # Fingerprint
+ /dev/qbt2000_fd                              u:object_r:fp_sensor_device:s0
+ /dev/qbt2000_ipc                             u:object_r:fp_sensor_device:s0
+-/dev/goodix_fp                               u:object_r:fp_sensor_device:s0
+ 
+ # Graphics
+ /dev/mali[0-9]                               u:object_r:gpu_device:s0
+@@ -113,4 +112,3 @@
+ /(vendor|system/vendor)/bin/hw/vendor\.lineage\.health-service\.samsung                            u:object_r:hal_lineage_health_default_exec:s0
+ /(vendor|system/vendor)/bin/hw/vendor\.samsung_slsi\.hardware\.SbwcDecompService@1\.0-service      u:object_r:hal_sbwcdecomp_default_exec:s0
+ /(vendor|system/vendor)/bin/hw/vendor\.samsung_slsi\.hardware\.epic-service                        u:object_r:hal_vendor_epic_service_default_exec:s0
+-/(vendor|system/vendor)/bin/hw/samsung\.hardware\.media\.c2-service                                u:object_r:mediacodec_exec:s0
 diff --git a/sepolicy/vendor/genfs_contexts b/sepolicy/vendor/genfs_contexts
 index 8aa539c..21d4e80 100644
 --- a/sepolicy/vendor/genfs_contexts
@@ -3923,9 +3940,6 @@ index fb3e301..0000000
 -    ],
 -    vendor: true,
 -}
-
-project hardware/samsung/nfc/
-diff: [Errno 2] No such file or directory: '/mnt/sdb1/l24/hardware/samsung/nfc'
 
 project kernel/samsung/universal2100/
 diff --git a/Makefile b/Makefile

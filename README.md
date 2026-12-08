@@ -20,9 +20,15 @@ Base trees are exy2100 LineageOS 23.2 + Samsung SLSI + LineageOS 24.0 platform p
 - **Removed duplicate vendor modules:** `librecordalive`, `libivp.elf`, `liblog.elf`, `libnn.elf`; `libivp`, etc.
 - **Fingerprint / IDs:** real stock fingerprint `samsung/p3sxxx/essi:15/AP3A.240905.015.A2/G998BXXSJHZC2:user/release-keys`; `SM-G998B`; stock PDA `G998BXXSJHZC2`.
 
-## Current blocker
+## Current blocker / progress
 
-Last recorded full `m -j64 bacon` blocker was **SELinux policy `checkpolicy`**. A later run was started, not confirmed complete. No verified flashable ROM zip. Kernel + `boot` targets previously succeeded. **No on-device testing.**
+- Full build got past **SELinux `checkpolicy`**; reached ~61% / 22.5k steps.
+- Fixed `file_contexts` duplicates: `/dev/goodix_fp`, `samsung.hardware.media.c2-service`.
+- Fixed `genfs_contexts` duplicates: `gpu_freq_table`, `npu_exynos/version`.
+- Fixed type collisions: `sysfs_block`, `sysfs_npu_version`, `hal_vendor_epic_service`, etc.
+- `checkpolicy` cleared; `file_contexts.device.sorted.tmp` duplicates cleared.
+- `build-manifest.xml` failure `repo manifest -r` caused by missing checked-out `hardware/samsung/nfc`; `repo sync -c hardware/samsung/nfc`; verified `repo manifest -o - -r`.
+- Rebuild running; no verified flashable ROM zip. Kernel + `boot` targets previously succeeded. **No on-device testing.**
 
 ## Known limitations
 
