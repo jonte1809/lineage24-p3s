@@ -122,7 +122,7 @@ RAM tmpfs `CCACHE_DIR` works with Ccache file-storage; `/dev/shm` or `tmpfs`. Di
 mkdir -p /dev/shm/ccache
 # Stop other builds + copying cache while active; don't overwrite authoritative cache.
 cp -a /mnt/sdb1/ccache/. /dev/shm/ccache/
-CCACHE_DIR=/dev/shm/ccache ccache -M 256G
+CCACHE_DIR=/dev/shm/ccache ccache -M 300G
 
 CCACHE_DIR=/dev/shm/ccache \
 CCACHE_COMPRESS=0 \

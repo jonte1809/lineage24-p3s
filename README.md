@@ -85,7 +85,7 @@ Checkpoint `050ad2e`; full instructions: [`docs/REPRODUCE.md`](docs/REPRODUCE.md
 ```bash
 mkdir -p /dev/shm/ccache
 cp -a /mnt/sdb1/ccache/. /dev/shm/ccache/   # separate RAM cache; don't overwrite disk cache
-CCACHE_DIR=/dev/shm/ccache ccache -M 256G
+CCACHE_DIR=/dev/shm/ccache ccache -M 300G
 
 CCACHE_DIR=/dev/shm/ccache \
 CCACHE_COMPRESS=0 \
@@ -93,7 +93,7 @@ _JAVA_OPTIONS=-Xmx256g \
 ./build-p3s.sh
 ```
 
-`CCACHE_COMPRESS=0`; `_JAVA_OPTIONS=-Xmx256g`; `CCACHE_DIR=/dev/shm/ccache ccache -M 256G`; `ccache -M`. Uncompressed cache uses more RAM; `max_size` capacity isn't reserved memory; Java heap maximum doesn't guarantee use; leave headroom for native compiler/linker + Soong + OS + other jobs; `-j64` needs substantial RAM. **No measured speedup claimed.**
+`CCACHE_COMPRESS=0`; `_JAVA_OPTIONS=-Xmx256g`; `CCACHE_DIR=/dev/shm/ccache ccache -M 300G`; `ccache -M`. Uncompressed cache uses more RAM; `max_size` capacity isn't reserved memory; Java heap maximum doesn't guarantee use; leave headroom for native compiler/linker + Soong + OS + other jobs; `-j64` needs substantial RAM. **No measured speedup claimed.**
 
 ## Unverified symptoms + pending tests — no fixes claimed
 
