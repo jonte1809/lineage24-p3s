@@ -1,0 +1,4201 @@
+
+project device/samsung/p3s/
+diff --git a/configs/audio/mixer_paths.xml b/configs/audio/mixer_paths.xml
+index 2abad32..23048b8 100644
+--- a/configs/audio/mixer_paths.xml
++++ b/configs/audio/mixer_paths.xml
+@@ -36,3445 +36,7 @@
+   <!-- DEMUX4 : dual-mic (mic1 l, mic2 r) -->
+   <!-- DEMUX5 : main-mic (mic1 l/r) same as DEMUX0 -->
+ 
+-  <!-- Start of mixer_gains.xml -->
+-  <!-- Device Gain Settings -->
+-    <!-- Default Gain -->
+-    <ctl name="VTS HPF SEL0" value="38" />
+-    <ctl name="VTS HPF SEL1" value="38" />
+-    <ctl name="VTS HPF SEL2" value="38" />
+-    <ctl name="VTS HPF EN0" value="enable" />
+-    <ctl name="VTS HPF EN1" value="enable" />
+-    <ctl name="VTS HPF EN2" value="enable" />
+-
+-    <!-- Output volume stage -->
+-    <path name="gain-media-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-media-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-bt-sco-headphone">
+-    </path>
+-
+-    <path name="gain-media-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-media-bt-a2dp-headphone">
+-    </path>
+-
+-    <path name="gain-media-usb-headphone">
+-    </path>
+-
+-    <path name="gain-media-usb-headset">
+-    </path>
+-
+-    <path name="gain-media-async-usb-headphone">
+-    </path>
+-
+-    <path name="gain-media-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-media-speaker-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-speaker-bt-sco-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-dual-speaker-bt-sco-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-speaker-bt-a2dp-headphone">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-dual-speaker-bt-a2dp-headphone">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-speaker-usb-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-dual-speaker-usb-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-speaker-async-usb-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-media-dual-speaker-async-usb-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-fm_radio-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-fm_radio-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-fm_radio-external">
+-    </path>
+-
+-    <path name="gain-fm_radio-usb-headset">
+-    </path>
+-
+-    <path name="gain-fm_radio-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-fm_radio-bt-a2dp-headphone">
+-    </path>
+-
+-    <path name="gain-usbfm_radio-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-usbfm_radio-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-usbfm_radio-usb-headset">
+-    </path>
+-
+-    <path name="gain-usbfm_radio-bt-a2dp-headphone">
+-    </path>
+-
+-    <path name="gain-remote_mic-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="32" />
+-    </path>
+-
+-    <path name="gain-remote_mic-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-remote_mic-usb-headset">
+-    </path>
+-
+-    <path name="gain-remote_mic-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-remote_mic-atune-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="32" />
+-    </path>
+-
+-    <path name="gain-remote_mic-atune-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-remote_mic-atune-usb-headset">
+-    </path>
+-
+-    <path name="gain-remote_mic-atune-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-ringtone-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-ringtone-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-usb-headset">
+-    </path>
+-
+-    <path name="gain-ringtone-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-ringtone-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-ringtone-speaker-bt-sco-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-dual-speaker-bt-sco-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-speaker-usb-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-dual-speaker-usb-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-speaker-async-usb-headset">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-ringtone-dual-speaker-async-usb-headset">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-gaming-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-gaming-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-tv-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-tv-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-communication-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-communication-usb-headset">
+-    </path>
+-
+-    <path name="gain-communication-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-usb-headset">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-voip-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-voip-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-voip-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-voip-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-voip-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-voip-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-voip-usb-headset">
+-    </path>
+-
+-    <path name="gain-voip-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-wificall_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-wificall_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_evs-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-wificall_evs-usb-headset">
+-    </path>
+-
+-    <path name="gain-wificall_evs-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-video_call-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-video_call-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-video_call-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-video_call-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-video_call-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-video_call-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-video_call-usb-headset">
+-    </path>
+-
+-    <path name="gain-video_call-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-incall_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-incall_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-incall_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-incall_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-incall_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-incall_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-incall_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-incall_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-incall_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-hearing-aid">
+-    </path>
+-
+-    <path name="gain-tty_mode-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-tty_mode-usb-headset">
+-    </path>
+-
+-    <path name="gain-tty_mode-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-handset">
+-        <ctl name="Left AMP PCM Gain" value="3" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dex-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dex-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-hearing-aid">
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-usb-headset">
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-usb-headset">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-call_forwarding_primary">
+-    </path>
+-
+-    <path name="gain-call_spectro">
+-    </path>
+-
+-    <path name="gain-karaoke-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="17" />
+-        <ctl name="Left Digital PCM Volume" value="745" />
+-        <ctl name="Right AMP PCM Gain" value="17" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <!-- Input volume stage -->
+-    <path name="gain-media-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-media-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="8738" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="5" />
+-    </path>
+-
+-    <path name="gain-media-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="21" />
+-    </path>
+-
+-    <path name="gain-media-3rd-mic">
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="21" />
+-    </path>
+-
+-    <path name="gain-media-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="8738" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="5" />
+-    </path>
+-
+-    <path name="gain-media-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-media-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-media-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-listenback-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-    </path>
+-
+-    <path name="gain-listenback-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-listenback-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-listenback-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-listenback-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-    </path>
+-
+-    <path name="gain-recording-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-recording-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-recording-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-recording-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-    </path>
+-
+-    <path name="gain-recording-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-recording-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-recording-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-interview-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5911" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="5911" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="21" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="21" />
+-    </path>
+-
+-    <path name="gain-camcorder-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-camcorder-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-camcorder-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-camcorder-multi-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="19" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="19" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="19" />
+-    </path>
+-
+-    <path name="gain-camcorder-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-    </path>
+-
+-    <path name="gain-camcorder-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-camcorder-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-camcorder-multi-mic-bt-sco-headset-in">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="0" />
+-    </path>
+-
+-    <path name="gain-recognition-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5140" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-    </path>
+-
+-    <path name="gain-recognition-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-recognition-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5140" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-    </path>
+-
+-    <path name="gain-recognition-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-recognition-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-recognition-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-bargein_samsung_engine-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="5140" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="9" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-bargein_samsung_engine-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-bargein_samsung_engine-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-bargein_samsung_engine-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-bargein_external_engine-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5911" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6425" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="19" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-    </path>
+-
+-    <path name="gain-bargein_external_engine-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-bargein_external_engine-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-bargein_external_engine-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-dualmic_samsung_engine-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5140" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="4873" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-dualmic_samsung_engine-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-dualmic_samsung_engine-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-dualmic_samsung_engine-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-dualmic_external_engine-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="3084" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="5140" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="32" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="32" />
+-    </path>
+-
+-    <path name="gain-dualmic_external_engine-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-dualmic_external_engine-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-dualmic_external_engine-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-communication-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-communication-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-gaming-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-gaming-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-communication-tv-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="10" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="10" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="10" />
+-    </path>
+-
+-    <path name="gain-communication-tv-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="10" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="10" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="10" />
+-    </path>
+-
+-    <path name="gain-communication-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-communication-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-communication-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-communication-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-communication-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-voip-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-voip-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-voip-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-voip-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-voip-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-voip-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-voip-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-voip-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-voip-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-samsung_voip_fmc-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_nb-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_wb-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_evs-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-wificall_evs-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_evs-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-wificall_evs-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-wificall_evs-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-video_call-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-video_call-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-video_call-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-video_call-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-video_call-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-video_call-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-video_call-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-video_call-bt-sco-nrec-headset-in">
+-    </path>
+-
+-    <path name="gain-video_call-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-video_call-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-incall_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-incall_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-incall_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-incall_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-incall_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-incall_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-incall_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-incall_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-incall_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-incall_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-incall_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-incall_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-incall_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_cp_evs-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-volte_vt_cp_evs-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-tty_mode-vco-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-    </path>
+-
+-    <path name="gain-tty_mode-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-tty_mode-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-tty_mode-async-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-tty_mode-async-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_incall_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_incall_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_cp_evs-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_nb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_wb-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-handset-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dex-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-dex-dual-speaker-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="8" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-headphone-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-screen_volte_vt_cp_evs-hearing-aid-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="26" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="26" />
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-vco-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-async-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-screen_tty_mode-async-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-vco-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="8" />
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-async-usb-full-mic">
+-    </path>
+-
+-    <path name="gain-ap_tty_mode-async-usb-hco-mic">
+-    </path>
+-
+-    <path name="gain-call_forwarding_primary-mic">
+-    </path>
+-
+-    <path name="gain-call_spectro-mic">
+-    </path>
+-
+-    <path name="gain-factory-media-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-factory-media-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-usb-headset">
+-    </path>
+-
+-    <path name="gain-loopback_packet-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-loopback_packet-lcia-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-internal-rx">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="0" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-incallmusic-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-handset">
+-        <ctl name="Left AMP PCM Gain" value="4" />
+-        <ctl name="Left Digital PCM Volume" value="761" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-bt-sco-headset">
+-    </path>
+-
+-    <path name="gain-realtimeloopback-usb-headset">
+-    </path>
+-
+-    <path name="gain-realtimeloopback-async-usb-headset">
+-    </path>
+-
+-    <path name="gain-echo_test-handset">
+-        <ctl name="Left AMP PCM Gain" value="10" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_test-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_test-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_test-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="20" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="20" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-handset">
+-        <ctl name="Left AMP PCM Gain" value="10" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-speaker">
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-speaker2">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-dual-speaker">
+-        <ctl name="Left AMP PCM Gain" value="18" />
+-        <ctl name="Left Digital PCM Volume" value="817" />
+-        <ctl name="Right AMP PCM Gain" value="18" />
+-        <ctl name="Right Digital PCM Volume" value="817" />
+-    </path>
+-
+-    <path name="gain-loopback-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="16" />
+-    </path>
+-
+-    <path name="gain-loopback-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="16" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="27" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="19" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-3rd-mic">
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="12" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="27" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="17" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-handset-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="27" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="17" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-speaker-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="27" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="17" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-loopback_packet-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-loopback_packet-internal-tx">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="16" />
+-    </path>
+-
+-    <path name="gain-loopback_packet-incallmusic-mic">
+-    </path>
+-
+-    <path name="gain-realtimeloopback-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="8738" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="5" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="11" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-3rd-mic">
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="3" />
+-    </path>
+-
+-    <path name="gain-realtimeloopback-bt-sco-headset-in">
+-    </path>
+-
+-    <path name="gain-realtimeloopback-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-realtimeloopback-async-usb-headset-mic">
+-    </path>
+-
+-    <path name="gain-echo_test-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="5911" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="18" />
+-    </path>
+-
+-    <path name="gain-echo_test-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="5911" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="9" />
+-    </path>
+-
+-    <path name="gain-echo_test-3rd-mic">
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="25" />
+-    </path>
+-
+-    <path name="gain-echo_test-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="34" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="17" />
+-    </path>
+-
+-    <path name="gain-echo_test-multi-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="24" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="34" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="24" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-mic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-3rd-mic">
+-        <ctl name="VTS DMIC GAIN MODE2" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN2" value="0" />
+-    </path>
+-
+-    <path name="gain-echo_thd_test-dualmic">
+-        <ctl name="VTS DMIC GAIN MODE0" value="6168" />
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN0" value="0" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="0" />
+-    </path>
+-
+-    <path name="gain-karaoke-2nd-mic">
+-        <ctl name="VTS DMIC GAIN MODE1" value="6168" />
+-        <ctl name="VTS CONTROL DMIC AUD GAIN1" value="21" />
+-    </path>
+-  <!-- End of mixer_gains.xml -->
++  <include name="/vendor/etc/mixer_gains.xml" />
+ 
+   <!-- Initial Mixer control configurations -->
+     <!-- A-Box Default Configuration for SIFS Width -->
+@@ -7086,7 +3648,7 @@
+ 
+     <!-- Voice Recording paths -->
+     <path name="recording-mic">
+-        <path name="media-dualmic" />
++        <path name="media-mic" />
+     </path>
+ 
+     <path name="recording-2nd-mic">
+@@ -7134,7 +3696,7 @@
+ 
+     <!-- Camcording paths -->
+     <path name="camcorder-mic">
+-        <path name="media-dualmic" />
++        <path name="media-mic" />
+     </path>
+ 
+     <path name="camcorder-2nd-mic">
+diff --git a/configs/sensors/hals.conf b/configs/sensors/hals.conf
+index 6c72bf4..4994553 100644
+--- a/configs/sensors/hals.conf
++++ b/configs/sensors/hals.conf
+@@ -1,3 +1,4 @@
+-/system/vendor/lib64/sensors.sensorhub_wait_for_mcu.so
++/system/vendor/lib64/sensors.sensorhub.so
+ /system/vendor/lib64/sensors.grip.so
++/system/vendor/lib64/sensors.bio.so
+ /system/vendor/lib64/sensors.flicker.so
+diff --git a/device.mk b/device.mk
+index 0c8da4c..906a873 100644
+--- a/device.mk
++++ b/device.mk
+@@ -12,21 +12,21 @@ $(call inherit-product, vendor/samsung/p3s/p3s-vendor.mk)
+ # Overlays
+ DEVICE_PACKAGE_OVERLAYS += $(LOCAL_PATH)/overlay
+ 
+-# Audio
+-# TODO(p3s): replace configs/audio/mixer_paths.xml with the one from stock
+-# G998B /vendor/etc/mixer_paths.xml (Ultra has different amps/mics).
++# Audio (stock G998BXXSJHZC2)
+ PRODUCT_COPY_FILES += \
+-    $(LOCAL_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml
++    $(LOCAL_PATH)/configs/audio/mixer_paths.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_paths.xml \
++    $(LOCAL_PATH)/configs/audio/mixer_gains.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mixer_gains.xml
+ 
+ # Camera - ID=50 is the 10x telephoto, ID=52 is the 3x telephoto
+ $(call soong_config_set,samsungCameraVars,extra_ids,50,52)
+ 
+ # Display
+-# TODO(p3s): display_id below is the S21 (o1s) panel. Get the real id for the
+-# Ultra panel (s6e3had) from `dumpsys display | grep uniqueId` on the phone,
+-# and build displayconfig.xml from the stock /vendor/etc/displayconfig/ file.
++# Stock p3s firmware ships no displayconfig at all, so there is no panel ID to
++# copy. Use the "default" fallback name, which DisplayDeviceConfig applies to
++# any display regardless of its physical ID.
++# TODO(p3s): retune the brightness map for the s6e3had panel (peak nits).
+ PRODUCT_COPY_FILES += \
+-    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/display_id_4633128672291735937.xml
++    $(LOCAL_PATH)/configs/display/displayconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/displayconfig/default.xml
+ 
+ # Recovery/vendor_boot firmware
+ # y792 = touchscreen, w9020 = S Pen digitizer, vl53l5 = laser AF
+@@ -46,8 +46,7 @@ PRODUCT_COPY_FILES += \
+     vendor/samsung/p3s/proprietary/vendor/firmware/p3_00_generic_xtalk_shape.bin:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/firmware/p3_00_generic_xtalk_shape.bin \
+     vendor/samsung/p3s/proprietary/vendor/firmware/p3_00_generic_xtalk_shape.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/vendor/firmware/p3_00_generic_xtalk_shape.bin
+ 
+-# Sensors
+-# TODO(p3s): take hals.conf from stock G998B /vendor/etc/sensors/hals.conf
++# Sensors (stock G998BXXSJHZC2)
+ PRODUCT_COPY_FILES += \
+     $(LOCAL_PATH)/configs/sensors/hals.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/hals.conf
+ 
+diff --git a/extract-files.py b/extract-files.py
+old mode 100644
+new mode 100755
+diff --git a/lineage_p3s.mk b/lineage_p3s.mk
+index 29b7aed..c6bf47e 100644
+--- a/lineage_p3s.mk
++++ b/lineage_p3s.mk
+@@ -24,15 +24,13 @@ PRODUCT_MANUFACTURER := samsung
+ 
+ PRODUCT_GMS_CLIENTID_BASE := android-samsung
+ 
+-# Use the latest approved GMS identifiers
+-# TODO(p3s): put the latest G998B firmware version here (e.g. from samfw/frija),
+-# format is the same as o1s: G998BXX....... in all three places below.
++# Use the latest approved GMS identifiers from the stock G998BXXSJHZC2 firmware
+ PRODUCT_BUILD_PROP_OVERRIDES += \
+-    BuildDesc="p3sxxx-user 15 AP3A.240905.015.A2 G998BXXXXXXXX release-keys" \
+-    BuildFingerprint=samsung/p3sxxx/p3s:11/RP1A.200720.012/G998BXXXXXXXX:user/release-keys \
++    BuildDesc="p3sxxx-user 15 AP3A.240905.015.A2 G998BXXSJHZC2 release-keys" \
++    BuildFingerprint=samsung/p3sxxx/essi:15/AP3A.240905.015.A2/G998BXXSJHZC2:user/release-keys \
+     DeviceProduct=p3sxxx \
+     SystemName=p3sxxx
+ 
+ # Define PDA property for camera
+ PRODUCT_SYSTEM_PROPERTIES += \
+-    ro.build.PDA=G998BXXXXXXXX
++    ro.build.PDA=G998BXXSJHZC2
+diff --git a/overlay/frameworks/base/core/res/res/values/config.xml b/overlay/frameworks/base/core/res/res/values/config.xml
+index 807ecbf..ca203bf 100644
+--- a/overlay/frameworks/base/core/res/res/values/config.xml
++++ b/overlay/frameworks/base/core/res/res/values/config.xml
+@@ -19,9 +19,6 @@
+ 
+ <!-- These resources are around just to allow their values to be customized
+      for different hardware and product builds.  Do not translate. -->
+-<!-- TODO(p3s): brightness arrays below are tuned for the S21 (o1s) panel.
+-     Re-tune for the Ultra panel; old p3s values are in
+-     Exynos2100-common/android_device_samsung_p3s (lineage-21). -->
+ <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+     <!-- Array of light sensor lux values to define our levels for auto backlight brightness support.
+          The N entries of this array define N + 1 control points as follows:
+@@ -70,6 +67,7 @@
+         <item>10000</item>
+         <item>20000</item>
+         <item>40000</item>
++        <item>999999</item>
+     </integer-array>
+ 
+     <!-- Array of desired screen brightness in nits corresponding to the lux values
+@@ -101,16 +99,17 @@
+         <item>220</item>
+         <item>450</item>
+         <item>450</item>
+-        <item>545</item>
+-        <item>590</item>
+-        <item>635</item>
+-        <item>680</item>
+-        <item>725</item>
+-        <item>770</item>
+-        <item>815</item>
+-        <item>860</item>
+-        <item>900</item>
+-        <item>900</item>
++        <item>557</item>
++        <item>612</item>
++        <item>668</item>
++        <item>724</item>
++        <item>780</item>
++        <item>836</item>
++        <item>892</item>
++        <item>948</item>
++        <item>1000</item>
++        <item>1000</item>
++        <item>1000</item>
+     </integer-array>
+ 
+     <!-- Flag indicating whether the we should enable the automatic brightness in Settings.
+diff --git a/proprietary-files.txt b/proprietary-files.txt
+index da3c025..e39ab1d 100644
+--- a/proprietary-files.txt
++++ b/proprietary-files.txt
+@@ -1,6 +1,4 @@
+-# Proprietary files - from Samsung package version G998BXXXXXXXX, unless pinned
+-# TODO(p3s): this list started as a copy of o1s. Check every path exists in
+-# the stock G998B vendor image before running extract-files.py.
++# Proprietary files - from Samsung package version G998BXXSJHZC2, unless pinned
+ 
+ # Audio
+ vendor/etc/dolby/dax-default.xml
+@@ -19,7 +17,6 @@ vendor/lib/lib_SamsungRec_08020.so
+ vendor/lib/lib_SoundBooster_ver1050.so
+ vendor/lib/lib_lvacfs.so
+ vendor/lib/libaudioproxy2.so
+-vendor/lib/librecordalive.so
+ vendor/lib/spatializer-aidl-V1-cpp.so
+ vendor/lib64/hw/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0-impl.so
+ vendor/lib64/soundfx/libaudiosaplus_sec.so
+@@ -72,8 +69,8 @@ vendor/lib64/libexynoscamera_ssl_plugin.so
+ vendor/lib64/libexynoscamera_vpl_plugin.so
+ 
+ # Camera dependencies
+-vendor/lib64/libtriplecam_image_optical_zoom.so
+-vendor/lib64/libtriplecam_video_optical_zoom.so
++vendor/lib64/libmulticam_image_optical_zoom.so
++vendor/lib64/libmulticam_video_optical_zoom.so
+ vendor/lib64/libtriplecapture_interface.so
+ vendor/lib64/libtriplepreview_interface.so
+ vendor/lib64/libvdis_core.so
+@@ -120,9 +117,6 @@ vendor/firmware/dsp_ivp_dm.bin
+ vendor/firmware/dsp_ivp_dm_do.bin
+ vendor/firmware/dsp_ivp_pm.bin
+ vendor/firmware/dsp_ivp_pm_do.bin
+-vendor/firmware/libivp.elf
+-vendor/firmware/liblog.elf
+-vendor/firmware/libnn.elf
+ 
+ # DRM Firmware
+ vendor/firmware/OD_V2.1.6_01_26_QVGA.nnc
+@@ -176,8 +170,16 @@ vendor/lib64/libgf_in_system_lib.so
+ vendor/lib64/libqfp_sensortest.so
+ vendor/lib64/libsynaFpSensorTestNwd.so
+ 
++# S Pen (w9020, Ultra) and laser AF (VL53L5) firmware
++vendor/firmware/w9020_p3_c0.bin
++vendor/firmware/w9020_p3_c1.bin
++vendor/firmware/w9020_p3_c2.bin
++vendor/firmware/w9020_p3_c3.bin
++vendor/firmware/p3_vl53l5.bin
++vendor/firmware/p3_00_generic_xtalk_shape.bin
++
+ # TSP firmware
+-vendor/firmware/y792_o1.bin
++vendor/firmware/y792_p3.bin
+ 
+ # Wi-Fi (BCM4389). TODO(p3s): check the folder (firmware/ or firmware/wifi/)
+ # against the stock vendor image of the firmware you extract from.
+diff --git a/setup-makefiles.py b/setup-makefiles.py
+old mode 100644
+new mode 100755
+
+project device/samsung/universal2100-common/
+diff --git a/common.mk b/common.mk
+index a19612e..11d2859 100644
+--- a/common.mk
++++ b/common.mk
+@@ -100,7 +100,7 @@ PRODUCT_COPY_FILES += \
+ 
+ # Codec2
+ PRODUCT_PACKAGES += \
+-    samsung.hardware.media.c2@1.2-service \
++    samsung.hardware.media.c2-service \
+     libExynosC2H264Dec \
+     libExynosC2H264Enc \
+     libExynosC2HevcDec \
+@@ -117,9 +117,7 @@ PRODUCT_PACKAGES += \
+     media_codecs_performance_c2.exynos2100 \
+     media_profiles_V1_0.exynos2100
+ 
+-# ConfigStore
+-PRODUCT_PACKAGES += \
+-    disable_configstore
++# ConfigStore: removed in Android 17 (CP2A), no longer needed
+ 
+ # Display
+ PRODUCT_PACKAGES += \
+@@ -194,8 +192,11 @@ PRODUCT_PACKAGES += \
+     android.hardware.health-service.samsung-recovery
+ 
+ # Lineage Health
+-PRODUCT_PACKAGES += \
+-    vendor.lineage.health-service.samsung
++# TODO(p3s): hardware/samsung's lineage health service needs the
++# WirelessFastCharge AIDL that was removed from vendor.lineage.health in 24.0.
++# Use Lineage's default health service until the interface is ported.
++#PRODUCT_PACKAGES += \
++#    vendor.lineage.health-service.samsung
+ 
+ # Keymaster
+ PRODUCT_PACKAGES += \
+@@ -242,6 +243,10 @@ PRODUCT_SOONG_NAMESPACES += \
+     hardware/broadcom/libbt \
+     hardware/google/interfaces \
+     hardware/google/pixel \
++    hardware/google/pixel/pixelstats \
++    hardware/google/pixel/power-libperfmgr \
++    hardware/google/pixel/thermal \
++    hardware/google/pixel/usb \
+     hardware/samsung \
+     hardware/samsung_slsi-linaro/exynos/cpboot_v3 \
+     hardware/samsung_slsi-linaro/exynos/epic \
+diff --git a/configs/kernel/p3s.cfg b/configs/kernel/p3s.cfg
+index f6756bb..5648894 100644
+--- a/configs/kernel/p3s.cfg
++++ b/configs/kernel/p3s.cfg
+@@ -1,31 +1,31 @@
+ p3s_eur_openx_w01_r02.dtbo
+-  custom0=0x02000000
+-  custom1=0x0f000000
++  custom0=0x00000002
++  custom1=0x0000000f
+ 
+ p3s_eur_openx_w01_r16.dtbo
+-  custom0=0x10000000
+-  custom1=0x10000000
++  custom0=0x00000010
++  custom1=0x00000010
+ 
+ p3s_eur_openx_w01_r17.dtbo
+-  custom0=0x11000000
+-  custom1=0x11000000
++  custom0=0x00000011
++  custom1=0x00000011
+ 
+ p3s_eur_openx_w01_r18.dtbo
+-  custom0=0x12000000
+-  custom1=0x12000000
++  custom0=0x00000012
++  custom1=0x00000012
+ 
+ p3s_eur_openx_w01_r19.dtbo
+-  custom0=0x13000000
+-  custom1=0x13000000
++  custom0=0x00000013
++  custom1=0x00000013
+ 
+ p3s_eur_openx_w01_r20.dtbo
+-  custom0=0x14000000
+-  custom1=0x14000000
++  custom0=0x00000014
++  custom1=0x00000014
+ 
+ p3s_eur_openx_w01_r21.dtbo
+-  custom0=0x15000000
+-  custom1=0x15000000
++  custom0=0x00000015
++  custom1=0x00000015
+ 
+ p3s_eur_openx_w01_r22.dtbo
+-  custom0=0x16000000
+-  custom1=0x20000000
++  custom0=0x00000016
++  custom1=0x00000020
+diff --git a/sepolicy/vendor/file.te b/sepolicy/vendor/file.te
+index 05ef5b3..557d56b 100644
+--- a/sepolicy/vendor/file.te
++++ b/sepolicy/vendor/file.te
+@@ -21,7 +21,7 @@ type migov_file, fs_type, sysfs_type;
+ # sysfs types
+ type sysfs_abox_writable, sysfs_type, rw_fs_type, fs_type;
+ type sysfs_bbd_writable, sysfs_type, fs_type;
+-type sysfs_block, sysfs_type, r_fs_type, fs_type;
++typeattribute sysfs_block r_fs_type;
+ type sysfs_block_writable, sysfs_type, rw_fs_type, fs_type;
+ type sysfs_camera, sysfs_type, r_fs_type, fs_type;
+ type sysfs_camera_writable, sysfs_type, rw_fs_type, fs_type;
+@@ -34,5 +34,3 @@ type sysfs_mem_boost_writable, sysfs_type, rw_fs_type, fs_type;
+ type sysfs_v4l, sysfs_type, r_fs_type, fs_type;
+ type sysfs_scsi_host, sysfs_type, rw_fs_type, fs_type;
+ 
+-# NPU version
+-type sysfs_npu_version, sysfs_type, r_fs_type, fs_type;
+diff --git a/sepolicy/vendor/genfs_contexts b/sepolicy/vendor/genfs_contexts
+index 8aa539c..21d4e80 100644
+--- a/sepolicy/vendor/genfs_contexts
++++ b/sepolicy/vendor/genfs_contexts
+@@ -68,7 +68,6 @@ genfscon sysfs /devices/platform/18500000.mali/dma_buf_gpu_mem
+ genfscon sysfs /devices/platform/18500000.mali/total_gpu_mem                           u:object_r:sysfs_gpu:s0
+ genfscon sysfs /devices/platform/18500000.mali/kprcs                                   u:object_r:sysfs_gpu:s0
+ genfscon sysfs /kernel/gpu/gpu_poweroff_delay                                          u:object_r:sysfs_gpu:s0
+-genfscon sysfs /kernel/gpu/gpu_freq_table                                              u:object_r:sysfs_gpu:s0
+ genfscon sysfs /kernel/gpu/gpu_max_clock                                               u:object_r:sysfs_gpu:s0
+ genfscon sysfs /kernel/gpu/gpu_mm_min_clock                                            u:object_r:sysfs_gpu:s0
+ 
+@@ -92,7 +91,6 @@ genfscon sysfs /devices/platform/17000010.devfreq_mif/devfreq/17000010.devfreq_m
+ genfscon sysfs /kernel/mm/vmscan/mem_boost_mode                                        u:object_r:sysfs_mem_boost_writable:s0
+ 
+ # NPU
+-genfscon sysfs /devices/platform/npu_exynos/version                                    u:object_r:sysfs_npu_version:s0
+ 
+ # Storage
+ genfscon sysfs /devices/platform/13100000.ufs/host0                                    u:object_r:sysfs_scsi_host:s0
+diff --git a/sepolicy/vendor/hal_epic_default.te b/sepolicy/vendor/hal_epic_default.te
+index 71fa103..d91f36c 100644
+--- a/sepolicy/vendor/hal_epic_default.te
++++ b/sepolicy/vendor/hal_epic_default.te
+@@ -17,4 +17,4 @@ vndbinder_use(hal_vendor_epic_service_default)
+ allow system_server hal_vendor_epic_service:service_manager find;
+ allow system_server hal_vendor_epic_service_default:binder call;
+ 
+-allow system_server epic_service:service_manager add;
++allow system_server hal_vendor_epic_service:service_manager add;
+
+project device/samsung_slsi/sepolicy/
+diff --git a/common/private/property_contexts b/common/private/property_contexts
+index 86e75e2..f6c229b 100644
+--- a/common/private/property_contexts
++++ b/common/private/property_contexts
+@@ -25,7 +25,6 @@ ril.NwNmId2                                  u:object_r:telephony_config_prop:s0
+ ro.boot.cpboot                               u:object_r:telephony_config_prop:s0
+ ro.multisim.                                 u:object_r:radio_prop:s0
+ ro.simbased.changetype                       u:object_r:telephony_config_prop:s0
+-ro.telephony.sim_slots.count                 u:object_r:radio_prop:s0
+ 
+ ### RFKILL
+ ro.rfkilldisabled                            u:object_r:rfkilldisabled_prop:s0
+diff --git a/common/vendor/file_contexts b/common/vendor/file_contexts
+index 7be24d8..c3eefcd 100644
+--- a/common/vendor/file_contexts
++++ b/common/vendor/file_contexts
+@@ -83,7 +83,6 @@
+ /dev/st21nfc                                 u:object_r:nfc_device:s0
+ 
+ ### NPU
+-/dev/vertex10                                u:object_r:npu_device:s0
+ 
+ ### qos
+ /dev/bus_throughput                          u:object_r:pm_qos_device:s0
+
+project hardware/samsung/
+diff --git a/Android.bp b/Android.bp
+index 869896a..c95ae2c 100644
+--- a/Android.bp
++++ b/Android.bp
+@@ -1,6 +1,7 @@
+ soong_namespace {
+     imports: [
+         "hardware/google/pixel",
++        "hardware/google/pixel/usb",
+         "hardware/google/interfaces",
+     ],
+ }
+diff --git a/aidl/lineage_health/Android.bp b/aidl/lineage_health/Android.bp
+deleted file mode 100644
+index 2b119d2..0000000
+--- a/aidl/lineage_health/Android.bp
++++ /dev/null
+@@ -1,23 +0,0 @@
+-//
+-// SPDX-FileCopyrightText: 2022-2026 The LineageOS Project
+-// SPDX-License-Identifier: Apache-2.0
+-//
+-
+-cc_binary {
+-    name: "vendor.lineage.health-service.samsung",
+-    vendor: true,
+-    relative_install_path: "hw",
+-    init_rc: ["vendor.lineage.health-service.samsung.rc"],
+-    vintf_fragments: ["vendor.lineage.health-service.samsung.xml"],
+-    srcs: [
+-        "service.cpp",
+-        "ChargingControl.cpp",
+-        "FastCharge.cpp",
+-        "WirelessFastCharge.cpp",
+-    ],
+-    shared_libs: [
+-        "libbase",
+-        "libbinder_ndk",
+-        "vendor.lineage.health-V3-ndk",
+-    ],
+-}
+diff --git a/hidl/consumerir/Android.bp b/hidl/consumerir/Android.bp
+deleted file mode 100644
+index fb3e301..0000000
+--- a/hidl/consumerir/Android.bp
++++ /dev/null
+@@ -1,34 +0,0 @@
+-//
+-// Copyright (C) 2020-2024 The LineageOS Project
+-//
+-// Licensed under the Apache License, Version 2.0 (the "License");
+-// you may not use this file except in compliance with the License.
+-// You may obtain a copy of the License at
+-//
+-//      http://www.apache.org/licenses/LICENSE-2.0
+-//
+-// Unless required by applicable law or agreed to in writing, software
+-// distributed under the License is distributed on an "AS IS" BASIS,
+-// WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+-// See the License for the specific language governing permissions and
+-// limitations under the License.
+-//
+-
+-cc_binary {
+-    name: "android.hardware.ir@1.0-service.samsung",
+-    defaults: ["samsung_header_path_defaults"],
+-    relative_install_path: "hw",
+-    init_rc: ["android.hardware.ir@1.0-service.samsung.rc"],
+-    srcs: [
+-        "ConsumerIr.cpp",
+-        "service.cpp",
+-    ],
+-    shared_libs: [
+-        "libbase",
+-        "libbinder",
+-        "libhidlbase",
+-        "libutils",
+-        "android.hardware.ir@1.0",
+-    ],
+-    vendor: true,
+-}
+
+project hardware/samsung/nfc/
+diff: [Errno 2] No such file or directory: '/mnt/sdb1/l24/hardware/samsung/nfc'
+
+project kernel/samsung/universal2100/
+diff --git a/Makefile b/Makefile
+index 2c41e9cc0292..08409d09b62d 100644
+--- a/Makefile
++++ b/Makefile
+@@ -794,6 +794,9 @@ KBUILD_CFLAGS += -Wno-format-invalid-specifier
+ KBUILD_CFLAGS += -Wno-gnu
+ # Quiet clang warning: comparison of unsigned expression < 0 is always false
+ KBUILD_CFLAGS += -Wno-tautological-compare
++# Newer clang warns about uninitialized variables passed as const pointers,
++# which this 5.4 kernel trips over in several Samsung drivers.
++KBUILD_CFLAGS += $(call cc-option,-Wno-uninitialized-const-pointer)
+ # CLANG uses a _MergedGlobals as optimization, but this breaks modpost, as the
+ # source of a reference will be _MergedGlobals and not on of the whitelisted names.
+ # See modpost pattern 2
+diff --git a/drivers/devfreq/exynos/exynos-devfreq.c b/drivers/devfreq/exynos/exynos-devfreq.c
+index abf8ce759811..1a862e7a23cf 100644
+--- a/drivers/devfreq/exynos/exynos-devfreq.c
++++ b/drivers/devfreq/exynos/exynos-devfreq.c
+@@ -1615,7 +1615,7 @@ static int exynos_devfreq_parse_dt(struct device_node *np, struct exynos_devfreq
+ #if defined(CONFIG_ECT) || defined(CONFIG_ECT_MODULE)
+ 	const char *devfreq_domain_name;
+ #endif
+-	const char *buf;
++	const char *buf = ""; /* clock name fallback; dfs_id short-circuits in practice */
+ 	const char *use_delay_time;
+ 	const char *pd_name;
+ 	const char *update_fvp;
+diff --git a/drivers/input/wacom/wacom_i2c_sec.c b/drivers/input/wacom/wacom_i2c_sec.c
+index ba98546f0dcb..9b16005c8e1f 100644
+--- a/drivers/input/wacom/wacom_i2c_sec.c
++++ b/drivers/input/wacom/wacom_i2c_sec.c
+@@ -1288,9 +1288,7 @@ static void print_spec_data(struct wacom_i2c *wac_i2c)
+ 	input_info(true, &client->dev, "%s\n", buff);
+ 	memset(buff, 0x00, buff_size);
+ 
+-	snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "drxx_spec: ");
+-	strlcat(buff, tmp_buf, buff_size);
+-	memset(tmp_buf, 0x00, CMD_RESULT_WORD_LEN);
++	strlcat(buff, "drxx_spec: ", buff_size);
+ 
+ 	for (i = 0; i < edata->max_x_ch; i++) {
+ 		snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "%lld ",
+@@ -1302,9 +1300,7 @@ static void print_spec_data(struct wacom_i2c *wac_i2c)
+ 	input_info(true, &client->dev, "%s\n", buff);
+ 	memset(buff, 0x00, buff_size);
+ 
+-	snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "drxy_spec: ");
+-	strlcat(buff, tmp_buf, buff_size);
+-	memset(tmp_buf, 0x00, CMD_RESULT_WORD_LEN);
++	strlcat(buff, "drxy_spec: ", buff_size);
+ 
+ 	for (i = 0; i < edata->max_x_ch; i++) {
+ 		snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "%lld ",
+@@ -1316,9 +1312,7 @@ static void print_spec_data(struct wacom_i2c *wac_i2c)
+ 	input_info(true, &client->dev, "%s\n", buff);
+ 	memset(buff, 0x00, buff_size);
+ 
+-	snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "dryx_spec: ");
+-	strlcat(buff, tmp_buf, buff_size);
+-	memset(tmp_buf, 0x00, CMD_RESULT_WORD_LEN);
++	strlcat(buff, "dryx_spec: ", buff_size);
+ 
+ 	for (i = 0; i < edata->max_y_ch; i++) {
+ 		snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "%lld ",
+@@ -1330,9 +1324,7 @@ static void print_spec_data(struct wacom_i2c *wac_i2c)
+ 	input_info(true, &client->dev, "%s\n", buff);
+ 	memset(buff, 0x00, buff_size);
+ 
+-	snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "dryy_spec: ");
+-	strlcat(buff, tmp_buf, buff_size);
+-	memset(tmp_buf, 0x00, CMD_RESULT_WORD_LEN);
++	strlcat(buff, "dryy_spec: ", buff_size);
+ 
+ 	for (i = 0; i < edata->max_y_ch; i++) {
+ 		snprintf(tmp_buf, CMD_RESULT_WORD_LEN, "%lld ",
+diff --git a/drivers/media/platform/exynos/camera/vendor/mcd/is-notifier.c b/drivers/media/platform/exynos/camera/vendor/mcd/is-notifier.c
+index a00e9170804e..676c14476989 100644
+--- a/drivers/media/platform/exynos/camera/vendor/mcd/is-notifier.c
++++ b/drivers/media/platform/exynos/camera/vendor/mcd/is-notifier.c
+@@ -70,7 +70,7 @@ void is_eeprom_info_update(int rom_id, char *header_ver)
+  *
+  *	Define the mask if you need to send only information from certain cameras.
+  */
+-int is_eeprom_wacom_update_notifier()
++int is_eeprom_wacom_update_notifier(void)
+ {
+ #ifdef CAMERA_NOTIFY_WACOM_CAM_MASK
+ 	u64 value = CAMERA_NOTIFY_WACOM_CAM_MASK & notify_value;
+diff --git a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux.c b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux.c
+index 9fdaa51db8d0..32ee9e95dd90 100644
+--- a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux.c
++++ b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux.c
+@@ -18797,7 +18797,7 @@ dhd_nla_put_sssr_dump_len(void *ndev, uint32 *arr_len)
+ #endif /* DHD_SSSR_DUMP */
+ 
+ uint32
+-dhd_get_time_str_len()
++dhd_get_time_str_len(void)
+ {
+ 	char *ts = NULL, time_str[128];
+ 
+diff --git a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux_platdev.c b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux_platdev.c
+index ea0b2a04b609..c1a78af7fb8e 100644
+--- a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux_platdev.c
++++ b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_linux_platdev.c
+@@ -887,7 +887,7 @@ static int dhd_wifi_platform_load_usb(void)
+ 	return 0;
+ }
+ 
+-static int dhd_wifi_platform_load()
++static int dhd_wifi_platform_load(void)
+ {
+ 	int err = 0;
+ 
+diff --git a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_pno.c b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_pno.c
+index cad7299e423d..cd61edf3e6e8 100644
+--- a/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_pno.c
++++ b/drivers/net/wireless/broadcom/bcmdhd_101_18/dhd_pno.c
+@@ -3090,8 +3090,8 @@ _dhd_pno_get_for_batch(dhd_pub_t *dhd, char *buf, int bufsize, int reason)
+ 	STATIC_ASSERT(sizeof(wl_pfn_net_info_v1_t) == sizeof(wl_pfn_net_info_v2_t));
+ 	STATIC_ASSERT(sizeof(wl_pfn_lnet_info_v1_t) == sizeof(wl_pfn_lnet_info_v2_t));
+ 	STATIC_ASSERT(sizeof(wl_pfn_subnet_info_v1_t) == sizeof(wl_pfn_subnet_info_v2_t));
+-	STATIC_ASSERT(OFFSETOF(wl_pfn_subnet_info_v1_t, SSID) ==
+-	              OFFSETOF(wl_pfn_subnet_info_v2_t, u.SSID));
++	STATIC_ASSERT(offsetof(wl_pfn_subnet_info_v1_t, SSID) ==
++	              offsetof(wl_pfn_subnet_info_v2_t, u.SSID));
+ 
+ 	DHD_PNO(("%s enter\n", __FUNCTION__));
+ 	_pno_state = PNO_GET_PNOSTATE(dhd);
+diff --git a/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfg_btcoex.c b/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfg_btcoex.c
+index 21a3feebfd5d..be14614ab329 100644
+--- a/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfg_btcoex.c
++++ b/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfg_btcoex.c
+@@ -434,7 +434,7 @@ void* wl_cfg80211_btcoex_init(struct net_device *ndev)
+ 	return btco_inf;
+ }
+ 
+-void wl_cfg80211_btcoex_kill_handler()
++void wl_cfg80211_btcoex_kill_handler(void)
+ {
+ 	if (!btcoex_info_loc)
+ 		return;
+@@ -447,7 +447,7 @@ void wl_cfg80211_btcoex_kill_handler()
+ 	wl_cfg80211_btcoex_init_handler_status();
+ }
+ 
+-void wl_cfg80211_btcoex_deinit()
++void wl_cfg80211_btcoex_deinit(void)
+ {
+ 	if (!btcoex_info_loc)
+ 		return;
+diff --git a/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfgscan.c b/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfgscan.c
+index f8eec52e1733..5f210b74ace1 100644
+--- a/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfgscan.c
++++ b/drivers/net/wireless/broadcom/bcmdhd_101_18/wl_cfgscan.c
+@@ -4227,8 +4227,8 @@ wl_notify_sched_scan_results(struct bcm_cfg80211 *cfg, struct net_device *ndev,
+ 	STATIC_ASSERT(sizeof(wl_pfn_net_info_v1_t) == sizeof(wl_pfn_net_info_v2_t));
+ 	STATIC_ASSERT(sizeof(wl_pfn_lnet_info_v1_t) == sizeof(wl_pfn_lnet_info_v2_t));
+ 	STATIC_ASSERT(sizeof(wl_pfn_subnet_info_v1_t) == sizeof(wl_pfn_subnet_info_v2_t));
+-	STATIC_ASSERT(OFFSETOF(wl_pfn_subnet_info_v1_t, SSID) ==
+-	              OFFSETOF(wl_pfn_subnet_info_v2_t, u.SSID));
++	STATIC_ASSERT(offsetof(wl_pfn_subnet_info_v1_t, SSID) ==
++	              offsetof(wl_pfn_subnet_info_v2_t, u.SSID));
+ 
+ 	/* Extract the version-specific items */
+ 	if (pfn_result_v1->version == PFN_SCANRESULT_VERSION_V1) {
+diff --git a/drivers/sensors/vl53l5/src/vl53l5_k_module.c b/drivers/sensors/vl53l5/src/vl53l5_k_module.c
+index 49097ef4a06d..34a45f28017f 100644
+--- a/drivers/sensors/vl53l5/src/vl53l5_k_module.c
++++ b/drivers/sensors/vl53l5/src/vl53l5_k_module.c
+@@ -818,7 +818,6 @@ static ssize_t vl53l5_firmware_version_show(struct device *dev,
+ {
+ 	struct vl53l5_k_module_t *p_module = dev_get_drvdata(dev);
+ 	struct vl53l5_version_t p_version;
+-	int status = STATUS_OK;
+ 	enum vl53l5_k_state_preset prev_state;
+ 
+ 	p_version.firmware.ver_major = 0;
+@@ -833,7 +832,7 @@ static ssize_t vl53l5_firmware_version_show(struct device *dev,
+ 		usleep_range(2000, 2100);
+ 	}
+ 
+-	status = vl53l5_get_version(&p_module->stdev, &p_version);
++	vl53l5_get_version(&p_module->stdev, &p_version);
+ 
+ 	if (prev_state <= VL53L5_STATE_LOW_POWER) {
+ 		vl53l5_ioctl_set_power_mode(p_module, NULL, VL53L5_POWER_STATE_LP_IDLE_COMMS);
+@@ -1415,10 +1414,9 @@ static ssize_t vl53l5_test_mode_store(struct device *dev,
+ {
+ 	struct vl53l5_k_module_t *p_module = dev_get_drvdata(dev);
+ 
+-	u8 val;
+-	int ret;
++	u8 val = 0;
+ 
+-	ret = kstrtou8(buf, 10, &val);
++	kstrtou8(buf, 10, &val);
+ 
+ 	switch(val) {
+ 	case 1:
+diff --git a/drivers/soc/samsung/exynos-cpupm.c b/drivers/soc/samsung/exynos-cpupm.c
+index a2f9e5ea90cd..9ea8ab2390e1 100644
+--- a/drivers/soc/samsung/exynos-cpupm.c
++++ b/drivers/soc/samsung/exynos-cpupm.c
+@@ -1341,7 +1341,7 @@ static int extern_idle_ip_init(struct device_node *dn)
+ 
+ 	for (i = 0; i < count; i++) {
+ 		struct idle_ip *ip;
+-		const char *name;
++		const char *name = NULL;
+ 
+ 		ip = kzalloc(sizeof(struct idle_ip), GFP_KERNEL);
+ 		if (!ip) {
+
+project prebuilts/misc/
+diff --git a/protobuf_vendorcompat/Android.bp b/protobuf_vendorcompat/Android.bp
+deleted file mode 100644
+index dc9273e..0000000
+--- a/protobuf_vendorcompat/Android.bp
++++ /dev/null
+@@ -1,50 +0,0 @@
+-package {
+-    default_applicable_licenses: ["prebuilts_misc_protobuf_vendorcompat_license"],
+-}
+-
+-// See: http://go/android-license-faq
+-license {
+-    name: "prebuilts_misc_protobuf_vendorcompat_license",
+-    license_kinds: ["SPDX-license-identifier-BSD"],
+-    license_text: ["LICENSE"],
+-}
+-
+-cc_prebuilt_library_shared {
+-    name: "libprotobuf-cpp-full-21.12-vendorcompat",
+-    stem: "libprotobuf-cpp-full-21.12",
+-    vendor: true,
+-    target: {
+-        android_arm: {
+-            srcs: ["arm/libprotobuf-cpp-full-21.12.so"],
+-        },
+-    },
+-
+-    shared_libs: [
+-        "libc++",
+-        "libc",
+-        "libdl",
+-        "liblog",
+-        "libm",
+-        "libz",
+-    ],
+-}
+-
+-cc_prebuilt_library_shared {
+-    name: "libprotobuf-cpp-lite-21.12-vendorcompat",
+-    stem: "libprotobuf-cpp-lite-21.12",
+-    vendor: true,
+-    target: {
+-        android_arm: {
+-            srcs: ["arm/libprotobuf-cpp-lite-21.12.so"],
+-        },
+-    },
+-
+-    shared_libs: [
+-        "libc++",
+-        "libc",
+-        "libdl",
+-        "liblog",
+-        "libm",
+-        "libz",
+-    ],
+-}

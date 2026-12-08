@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote name="gh"   fetch="https://github.com/" />
+  <remote name="exy"  fetch="https://github.com/" />
+
+  <!-- ============================================================
+       Samsung Exynos 2100 platform HALs - official LineageOS 24.0
+       ============================================================ -->
+  <project path="hardware/samsung"
+           name="exy2100/android_hardware_samsung"
+           remote="exy" revision="lineage-23.2" />
+
+  <project path="hardware/samsung_slsi-linaro/config"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_config"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/exynos"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_exynos"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/exynos5"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_exynos5"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/graphics"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_graphics"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/interfaces"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_interfaces"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/openmax"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_openmax"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/codec2"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_codec2"
+           remote="gh" revision="lineage-24.0" />
+  <project path="hardware/samsung_slsi-linaro/sgpu"
+           name="LineageOS/android_hardware_samsung_slsi-linaro_sgpu"
+           remote="gh" revision="lineage-24.0" />
+
+  <project path="device/samsung_slsi/sepolicy"
+           name="LineageOS/android_device_samsung_slsi_sepolicy"
+           remote="gh" revision="lineage-24.0" />
+
+  <!-- ============================================================
+       Exynos 2100 common tree, vendor blobs & kernel (LOS 23.2)
+       Forward-ported to 24.0 during bringup.
+       ============================================================ -->
+  <project path="device/samsung/universal2100-common"
+           name="exy2100/android_device_samsung_universal2100-common"
+           remote="exy" revision="lineage-23.2" />
+  <project path="vendor/samsung/universal2100-common"
+           name="exy2100/proprietary_vendor_samsung_universal2100-common"
+           remote="exy" revision="lineage-23.2" />
+  <project path="kernel/samsung/universal2100"
+           name="exy2100/android_kernel_samsung_universal2100"
+           remote="exy" revision="lineage-23.2" />
+
+  <!-- ============================================================
+       Galaxy S21 Ultra (SM-G998B) device tree
+       ============================================================ -->
+  <project path="device/samsung/p3s"
+           name="sino-Git379/android_device_samsung_p3s"
+           remote="gh" revision="lineage-23.2" />
+
+</manifest>

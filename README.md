@@ -1,0 +1,99 @@
+# p3s Android 17 / LineageOS 24.0 (`cp2a`) port — work backup
+
+Temporary backup of in-progress work on **Samsung Galaxy S21 Ultra Exynos `p3s` / SM-G998B**, target `lineage_p3s-cp2a-userdebug`, Android 17, kernel 5.4.
+
+Base trees are exy2100 LineageOS 23.2 + Samsung SLSI + LineageOS 24.0 platform pieces; device `p3s` scaffold; `hardware/samsung` exy2100 fork; Samsung SLSI exynos exy2100 fork. See `roomservice.xml` + `p3s-manifest.xml`.
+
+## Status
+
+- **Kernel + `boot` artifacts built:** `boot.img`, `vendor_boot.img`, `dtbo.img`.
+- **272 / 272 `modules.load` verified staged.**
+- **Stock `G998BXXSJHZC2` p3s vendor blobs extracted**; p3s vendor makefiles regenerated.
+- **Stock audio/sensor configs:** `mixer_paths.xml`, `mixer_gains.xml`, `sensors/hals.conf`; stock `mixer_gains` include preserved.
+- **Firmware additions:** `p3_*`, `w9020_p3_c0..c3`, `p3_vl53l5`, `p3_00_generic_xtalk_shape`, `y792_p3`; `y792_o1→y792_p3`; `libtriplecam→libmulticam`.
+- **DTBO `p3s.cfg` corrected:** custom revision fields match stock 8-entry table; `custom0/custom1`.
+- **Corrected DTBO + boot + vendor_boot targets.**
+- **Repaired numerous newer-Clang kernel errors.**
+- **Repaired Android 17 Soong issues:** `c2`, namespaces, Epic, `protobuf_vendorcompat`, `hardware/samsung` `sysinput`, ConsumerIR disable, Lineage `WirelessFastCharge` disable, etc.
+- **Repaired many Android 17 SELinux collisions** in `samsung_slsi`, `universal2100`, `sysfs`, `epic`, `genfs`, `vertex10`, property contexts.
+- **Display / framework:** Ultra `config.xml` auto-brightness arrays corrected; `displayconfig` uses `default.xml`, not real panel id; `mixer`; `modules`; p3s vs o1s confusion reduced.
+- **Removed duplicate vendor modules:** `librecordalive`, `libivp.elf`, `liblog.elf`, `libnn.elf`; `libivp`, etc.
+- **Fingerprint / IDs:** real stock fingerprint `samsung/p3sxxx/essi:15/AP3A.240905.015.A2/G998BXXSJHZC2:user/release-keys`; `SM-G998B`; stock PDA `G998BXXSJHZC2`.
+
+## Current blocker
+
+Last recorded full `m -j64 bacon` blocker was **SELinux policy `checkpolicy`**. A later run was started, not confirmed complete. No verified flashable ROM zip. Kernel + `boot` targets previously succeeded. **No on-device testing.**
+
+## Known limitations
+
+- `vendor.lineage.health-service.samsung` disabled because Android 17 `vendor.lineage.health` no longer has `WirelessFastCharge` AIDL V3; only default Lineage health. No Samsung charging/fast-charge/wireless-fast-charge.
+- Brightness/panel-specific tuning incomplete; `displayconfig` `default.xml`; real panel `display_id` not known; panel peak nits / `displayconfig` curves need tuning; status-bar height TODO.
+- SELinux not confirmed enforcing; policy is incomplete.
+- Stock `G998BXXSJHZC2` matching vendor/modem/firmware required.
+- `vendor.lineage.health` AIDL `frozen:true`; disabled Samsung health service `Android.bp` saved as `.disabled`, not active.
+- `prebuilts/misc/protobuf_vendorcompat/Android.bp` disabled/saved `.disabled`.
+- `hardware/samsung/hidl/consumerir/Android.bp` disabled/saved `.disabled`.
+- `hardware/samsung/aidl/lineage_health/Android.bp` disabled/saved `.disabled`.
+- `hardware/samsung_slsi-linaro/exynos/epic` kang'd untracked Epic tree saved here.
+- Displayconfig source `device/samsung/p3s/configs/display/displayconfig.xml`.
+- `mixer_gains` `mixer_paths` sensors files are stock verbatim except p3s `mixer_gains` + packaging edits.
+- Full runtime unknown: boot, display, touch + S Pen, camera, audio, RIL, Wi-Fi/BT, UWB, sensors, FOD, charging, S Pen charging, recovery, encryption, OTA, battery, suspend, Samsung specifics.
+- Flashing caveats: unlocked Samsung bootloader; custom recovery; matching `vbmeta` disable verity/verification; testkey AVB `--flags 3`; correct super layout; full stock + current custom ROM backup; EFS safe; stock restore.
+
+## Contents
+
+- `p3s-changes.patch` — repo-level tracked diff snapshot.
+- `project-patches/` — per-project tracked `git diff --binary` patches + `project-map.txt`.
+- `extra-files/p3s-configs/` — p3s device `configs/` snapshot incl. untracked `mixer_gains`, `mixer_paths`, `hals`, display.
+- `extra-files/disabled/` — `.disabled` files created by disabling broken modules.
+- `extra-files/epic/` — kang'd Epic source tree.
+- `roomservice.xml` — `.repo/local_manifests/roomservice.xml`.
+- `p3s-manifest.xml` — `repo manifest -o`, not revision-as-HEAD because an unrelated `hardware/samsung/nfc` project wasn't synced.
+- `build-p3s.sh` — Android build helper logging to `livelog`, `m -j64`, `ccache`, `lunch lineage_p3s-cp2a-userdebug`, `boot`/`bacon`.
+- `samfirm.py` — Samsung FUS downloader/decryptor.
+- `p3s-build.log` — `livelog` snapshot.
+- **Not included:** full Android tree, `out/`, generated `vendor/samsung/p3s` proprietary vendor blobs, stock Samsung FUS firmware, downloaded `super`, caches, secrets. Re-extract p3s vendor from stock `G998BXXSJHZC2` if needed; common vendor tree required separately.
+
+## Reapply roughly
+
+```bash
+cd /path/to/lineage-24.0
+mkdir -p .repo/local_manifests
+cp roomservice.xml .repo/local_manifests/roomservice.xml
+# repo sync -c -j64 --force-sync --no-clone-bundle
+
+# Apply per-project patches from inside the matching checkout, e.g.:
+cd device/samsung/p3s
+git apply /path/to/device_samsung_p3s.patch
+
+# Or inspect combined patch `p3s-changes.patch`.
+# Copy curated untracked extras as appropriate:
+#   extra-files/p3s-configs/*        -> device/samsung/p3s/configs/
+#   extra-files/disabled/*           -> matching `.disabled` locations
+#   extra-files/epic/*               -> hardware/samsung_slsi-linaro/exynos/epic/
+```
+
+## Build
+
+```bash
+source build/envsetup.sh
+lunch lineage_p3s-cp2a-userdebug
+m -j64 bootimage vendorbootimage dtboimage   # boot test
+m -j64 bacon                                 # full ROM
+```
+
+Or `./build-p3s.sh boot` / `./build-p3s.sh`. Output appends to `livelog`.
+
+## Source tree edits summary
+
+- `device/samsung/p3s`: device, overlay, proprietary list, configs, modules/firmware packaging, display/brightness.
+- `device/samsung/universal2100-common`: packages, SELinux, DTBO `p3s.cfg`, kernel module lists? inspect patch.
+- `device/samsung_slsi/sepolicy`: policy collision fixes.
+- `hardware/samsung`: Soong `sysinput`, ConsumerIR disabled, Lineage health disabled.
+- `hardware/samsung_slsi-linaro/exynos`: Epic kang.
+- `kernel/samsung/universal2100`: Clang-17+ `-Werror` source + `-Wno-uninitialized-const-pointer`, real uninitialized fixes, Wacom/Broadcom/Samsung driver forward-port fixes.
+- `vendor/samsung/p3s` generated + cleaned; **not included** here.
+- `vendor/samsung/universal2100-common` restored + used; **not included** here.
+- `build-p3s.sh`, `tools/samfirm.py`.
+- `prebuilts/misc/protobuf_vendorcompat` disabled.
+- `hardware/lineage/interfaces/health/aidl` reverted `frozen:true` earlier but no current diff; don't lose on reapply if needed.
