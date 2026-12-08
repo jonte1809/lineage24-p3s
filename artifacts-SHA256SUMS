@@ -1,0 +1,6 @@
+bcbe776e2dbd2d35b29c86a657ea23de9937016464042171504641656e90fd43  out/target/product/p3s/lineage-24.0-20261208-UNOFFICIAL-p3s.zip
+ca21d13a9198d2084a7e0fef667e6f30bdb82925216facfa75328dacd97aba10  out/target/product/p3s/boot.img
+39e92354af5809fd278be3644ef99959f06d7264f1162083346e0fd49e334048  out/target/product/p3s/vendor_boot.img
+c46010b8e1caf76599065f5b8385dd03f5bf2dbbeae3ab758c78791f13ccf907  out/target/product/p3s/dtbo.img
+660e452a06ff8d06260fdc52c11b53ebeb471630aa6c78b54a510d3b93df50fd  out/target/product/p3s/recovery.img
+e2ffdfdba7d14fab4b6186de9fe134ceddbd1063bca3457d49de766e0439284a  out/target/product/p3s/vbmeta.img

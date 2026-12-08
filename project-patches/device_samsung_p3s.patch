@@ -3599,18 +3599,19 @@ index 807ecbf..ca203bf 100644
  
      <!-- Flag indicating whether the we should enable the automatic brightness in Settings.
 diff --git a/proprietary-files.txt b/proprietary-files.txt
-index da3c025..e39ab1d 100644
+index da3c025..b3ab1ca 100644
 --- a/proprietary-files.txt
 +++ b/proprietary-files.txt
-@@ -1,6 +1,4 @@
+@@ -1,6 +1,5 @@
 -# Proprietary files - from Samsung package version G998BXXXXXXXX, unless pinned
 -# TODO(p3s): this list started as a copy of o1s. Check every path exists in
 -# the stock G998B vendor image before running extract-files.py.
++
 +# Proprietary files - from Samsung package version G998BXXSJHZC2, unless pinned
  
  # Audio
  vendor/etc/dolby/dax-default.xml
-@@ -19,7 +17,6 @@ vendor/lib/lib_SamsungRec_08020.so
+@@ -19,7 +18,6 @@ vendor/lib/lib_SamsungRec_08020.so
  vendor/lib/lib_SoundBooster_ver1050.so
  vendor/lib/lib_lvacfs.so
  vendor/lib/libaudioproxy2.so
@@ -3618,7 +3619,7 @@ index da3c025..e39ab1d 100644
  vendor/lib/spatializer-aidl-V1-cpp.so
  vendor/lib64/hw/vendor.samsung_slsi.hardware.ExynosA2DPOffload@3.0-impl.so
  vendor/lib64/soundfx/libaudiosaplus_sec.so
-@@ -72,8 +69,8 @@ vendor/lib64/libexynoscamera_ssl_plugin.so
+@@ -72,8 +70,8 @@ vendor/lib64/libexynoscamera_ssl_plugin.so
  vendor/lib64/libexynoscamera_vpl_plugin.so
  
  # Camera dependencies
@@ -3629,7 +3630,7 @@ index da3c025..e39ab1d 100644
  vendor/lib64/libtriplecapture_interface.so
  vendor/lib64/libtriplepreview_interface.so
  vendor/lib64/libvdis_core.so
-@@ -120,9 +117,6 @@ vendor/firmware/dsp_ivp_dm.bin
+@@ -120,9 +118,6 @@ vendor/firmware/dsp_ivp_dm.bin
  vendor/firmware/dsp_ivp_dm_do.bin
  vendor/firmware/dsp_ivp_pm.bin
  vendor/firmware/dsp_ivp_pm_do.bin
@@ -3639,7 +3640,7 @@ index da3c025..e39ab1d 100644
  
  # DRM Firmware
  vendor/firmware/OD_V2.1.6_01_26_QVGA.nnc
-@@ -176,8 +170,16 @@ vendor/lib64/libgf_in_system_lib.so
+@@ -176,8 +171,16 @@ vendor/lib64/libgf_in_system_lib.so
  vendor/lib64/libqfp_sensortest.so
  vendor/lib64/libsynaFpSensorTestNwd.so
  
@@ -3657,6 +3658,11 @@ index da3c025..e39ab1d 100644
  
  # Wi-Fi (BCM4389). TODO(p3s): check the folder (firmware/ or firmware/wifi/)
  # against the stock vendor image of the firmware you extract from.
+@@ -195,3 +198,4 @@ vendor/firmware/wifi/nvram.txt_1wk_es43_c0
+ vendor/firmware/wifi/nvram.txt_ES30_semco_c0
+ vendor/firmware/wifi/nvram.txt_ES32_semco_c0
+ vendor/firmware/wifi/nvram.txt_ES40_semco_c1
++vendor/lib/librecordalive.so
 diff --git a/setup-makefiles.py b/setup-makefiles.py
 old mode 100644
 new mode 100755
